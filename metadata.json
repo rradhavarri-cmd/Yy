@@ -1,0 +1,8 @@
+{
+  "name": "Remix: LearnLens",
+  "description": "Scan and solve educational questions with AI-powered video explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
